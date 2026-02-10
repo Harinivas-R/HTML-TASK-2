@@ -1,0 +1,65 @@
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+}
+.card::before{
+  content:"";
+  display:block;
+  height:4px;
+  background:var(--primary);
+  border-radius:10px 10px 0 0;
+  margin:-20px -20px 15px -20px;
+}
+.btn{
+  background:var(--primary);
+  color:white;
+  padding:10px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+.btn:hover{
+  background:#162a63;
+}
+.btn:active{
+  transform:scale(.97);
+}
+.btn:disabled{
+  background:gray;
+  cursor:not-allowed;
+}
+input{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+input:focus{
+  border-color:var(--primary);
+  outline:none;
+}
+.badge{
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:12px;
+  color:white;
+}
+.active{ background:var(--accent); }
+.pending{ background:orange; }
+.late{ background:var(--danger); }
+.profile{
+  display:flex;
+  gap:20px;
+  align-items:center;
+}
+.profile img{
+  width:100px;
+  border-radius:50%;
+}
